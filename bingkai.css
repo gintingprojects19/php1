@@ -1,0 +1,35 @@
+.bingkai{
+    background-color: darkgoldenrod;
+    color: white;
+    width: 20%;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    
+}
+.bingkai2{
+    background-color: rgb(117, 25, 4);
+    color: white;
+    width: 20%;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+}
+.pht{
+    width: 20%;
+}
+li{
+    list-style: none;
+}
+.pvid{
+    width: 50%;
+    margin-left: 25%;
+    height: 500px;
+
+}
+.kotak{
+    width: 80%;
+    height: 400px;
+    background-color: grey;
+    margin: auto;
+}
